@@ -15,7 +15,7 @@ document.querySelectorAll("#nav a").forEach(link => {
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Replace this with the real business WhatsApp number.
-const demoWhatsAppNumber = "2348000000000";
+const demoWhatsAppNumber = "2348066519276";
 
 function openWhatsApp(service) {
     const message = `Hello, I would like to enquire about ${service}. Please share more information.`;
