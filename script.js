@@ -1,7 +1,7 @@
 
 const menuBtn = document.getElementById("menuBtn");
 const nav = document.getElementById("nav");
-
+nav.classList.remove("open");
 menuBtn.addEventListener("click", () => {
     nav.classList.toggle("open");
 });

@@ -884,3 +884,13 @@ footer p {
     }
 }
 
+/* FINAL MOBILE NAVIGATION FIX */
+@media screen and (max-width: 650px) {
+    .header #nav:not(.open) {
+        display: none !important;
+    }
+
+    .header #nav.open {
+        display: flex !important;
+    }
+}
